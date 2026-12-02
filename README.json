@@ -580,7 +580,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:00:24.307Z",
+    "last_updated": "2026-12-02T14:40:38.782Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Awesome Makeup Transfer resources",
@@ -589,7 +589,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2025-12-10T23:44:27Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "thaoshibe",
       "repo": "awesome-makeup-transfer",
       "stars": 285,
